@@ -211,7 +211,18 @@ http://localhost:5174/
 - Improved anomaly detection.
 - Monthly and yearly expense reports.
 
-## 11. Conclusion
+## 11. Assumptions Made
+
+- Each expense must have a valid date, positive amount, and vendor name.
+- Vendor names are matched against predefined vendor-to-category mappings.
+- Vendors not found in the mapping are assigned to the "Other" category.
+- An expense is flagged as an anomaly when its amount exceeds three times the average expense for its category.
+- CSV files must contain the required columns: date, amount, vendorName, and description.
+- Dashboard summaries are calculated using the selected month.
+- Top vendors are determined by their total spending.
+- Anomaly detection is based on available historical expense records.
+
+## 12. Conclusion
 
 Mini Expense Manager demonstrates the development of a full-stack expense tracking application using modern web technologies.
 
